@@ -1,16 +1,15 @@
+# 🛍️ TrendyolLight
 
-
-# TrendyolLight
-
-TrendyolLight, React ve Vite kullanılarak geliştirilmiş, modern ve hızlı bir e-ticaret uygulamasıdır. Kullanıcılar ürünleri görüntüleyebilir, sepete ekleyebilir ve detay sayfasında ürün bilgilerini inceleyebilir. Proje, öğrenme ve geliştirme amaçlı hazırlanmıştır.
+TrendyolLight, React ve Vite kullanılarak geliştirilmiş modern ve hızlı bir e-ticaret uygulamasıdır. Kullanıcılar ürünleri görüntüleyebilir, sepete ekleyebilir ve ürün detaylarını inceleyebilir. Proje, öğrenme ve geliştirme amacıyla hazırlanmıştır.
 
 ---
 
-## Ekran Görünütüleri
+## 🖼️ Ekran Görüntüleri
 
-![](./trendyollight.gif)
+![TrendyolLight](./trendyollight.gif)
 
-## İçindekiler
+## 📑 İçindekiler
+
 - [Proje Amacı](#proje-amacı)
 - [Kullanılan Teknolojiler](#kullanılan-teknolojiler)
 - [Özellikler](#özellikler)
@@ -23,79 +22,99 @@ TrendyolLight, React ve Vite kullanılarak geliştirilmiş, modern ve hızlı bi
 
 ---
 
-## Proje Amacı
+## 🎯 Proje Amacı
 
-Bu proje, React ekosistemini ve modern frontend geliştirme araçlarını kullanarak temel bir e-ticaret deneyimi sunmayı amaçlar. Kod yapısı, component mimarisi ve state yönetimi gibi konularda örnek teşkil eder.
+Bu proje, React ekosistemini ve modern frontend geliştirme araçlarını kullanarak temel bir e-ticaret deneyimi sunmayı amaçlamaktadır. Component mimarisi ve state yönetimi gibi konularda pratik yapmak için geliştirilmiştir.
 
-## Kullanılan Teknolojiler
+## 🧩 Kullanılan Teknolojiler
 
-- **React**: Kullanıcı arayüzü oluşturmak için ana kütüphane.
-- **Vite**: Hızlı geliştirme ve derleme ortamı sağlar.
-- **Context API**: Uygulama genelinde sepet gibi global state yönetimi için kullanılır.
-- **ESLint**: Kod kalitesini ve tutarlılığını korumak için linting aracı.
-- **JavaScript (JSX)**: Bileşen tabanlı geliştirme için.
-- **CSS**: Temel stillendirme için.
+- **React:** Kullanıcı arayüzü oluşturmak için.
+- **Vite:** Hızlı geliştirme ve derleme ortamı.
+- **Context API:** Sepet gibi global state yönetimi.
+- **JavaScript (JSX):** Bileşen tabanlı geliştirme.
+- **CSS:** Arayüz ve stil yönetimi.
+- **ESLint:** Kod kalitesini ve tutarlılığını korumak için.
 
-## Özellikler
+## 🚀 Özellikler
 
-- Ürün listeleme ve detay sayfası
-- Sepet yönetimi (ekle, çıkar, toplam tutar)
-- Responsive ve modern arayüz
-- Component tabanlı mimari
+- Ürün listeleme ve ürün detay sayfası.
+- Sepete ürün ekleme ve çıkarma.
+- Sepet toplam tutarını görüntüleme.
+- Responsive ve modern kullanıcı arayüzü.
+- Component tabanlı mimari.
+- Context API ile global sepet yönetimi.
 
-## Klasör Yapısı
+## 📁 Klasör Yapısı
 
-```
+```text
 src/
-	App.jsx           # Ana uygulama bileşeni
-	index.css         # Global stiller
-	main.jsx          # Uygulama giriş noktası
-	components/       # Tekil ve tekrar kullanılabilir bileşenler
-		Button.jsx
-		Card.jsx
-		Navbar.jsx
-	context/          # Global state yönetimi
-		CartContext.jsx
-	layouts/          # Sayfa düzenleri
-		MainLayout.jsx
-	pages/            # Sayfa bileşenleri
-		Cart.jsx
-		Home.jsx
-		ProductDetail.jsx
+├── App.jsx
+├── index.css
+├── main.jsx
+├── components/
+│   ├── Button.jsx
+│   ├── Card.jsx
+│   └── Navbar.jsx
+├── context/
+│   └── CartContext.jsx
+├── layouts/
+│   └── MainLayout.jsx
+└── pages/
+    ├── Cart.jsx
+    ├── Home.jsx
+    └── ProductDetail.jsx
 ```
 
-## Kurulum
+## ⚙️ Kurulum
 
-1. Depoyu klonlayın:
-	 ```bash
-	 git clone https://github.com/kullaniciadi/TrendyolLight.git
-	 cd TrendyolLight
-	 ```
-2. Bağımlılıkları yükleyin:
-	 ```bash
-	 npm install
-	 ```
-3. Geliştirme sunucusunu başlatın:
-	 ```bash
-	 npm run dev
-	 ```
+Projeyi yerel bilgisayarında çalıştırmak için aşağıdaki adımları izle:
 
-## Kullanım
+```bash
+# Depoyu klonla
+git clone https://github.com/furkan-culha/TrendyolLight.git
 
-Geliştirme sunucusu başlatıldıktan sonra tarayıcınızda `http://localhost:5173` adresini ziyaret ederek uygulamayı görüntüleyebilirsiniz.
+# Proje klasörüne gir
+cd TrendyolLight
 
-## Katkı Sağlama
+# Bağımlılıkları yükle
+npm install
 
-Katkıda bulunmak için:
-1. Depoyu fork'layın
-2. Yeni bir branch oluşturun (`git checkout -b ozellik-adi`)
-3. Değişikliklerinizi yapın ve commit'leyin
-4. Pull request gönderin
+# Geliştirme sunucusunu başlat
+npm run dev
+```
 
-## Lisans
+## 💻 Kullanım
 
-Bu proje MIT lisansı ile lisanslanmıştır. Detaylar için LICENSE dosyasını inceleyebilirsiniz.
+Geliştirme sunucusunu başlattıktan sonra tarayıcında aşağıdaki adresi ziyaret ederek uygulamayı görüntüleyebilirsin:
 
-## İletişim
+```text
+http://localhost:5173
+```
 
-Sorularınız veya önerileriniz için [e-posta adresinizi buraya ekleyin] veya GitHub Issues üzerinden iletişime geçebilirsiniz.
+## 🤝 Katkı Sağlama
+
+Projeye katkıda bulunmak istersen:
+
+1. Depoyu fork'la.
+2. Yeni bir branch oluştur:
+
+   ```bash
+   git checkout -b ozellik-adi
+   ```
+
+3. Değişikliklerini yap ve commit'le.
+4. Pull Request gönder.
+
+## 📄 Lisans
+
+Bu proje eğitim ve kişisel gelişim amacıyla geliştirilmiştir.
+
+## 📬 İletişim
+
+Soruların veya önerilerin için GitHub Issues üzerinden iletişime geçebilirsin.
+
+GitHub: [furkan-culha](https://github.com/furkan-culha)
+
+---
+
+⭐ Projeyi beğendiysen GitHub üzerinden yıldız vermeyi unutma!
